@@ -1,0 +1,5 @@
+section,detail
+purpose,Illustrative mock population for the dashboard
+sample_size,320
+seed,42
+note,Replace with real PRISM or county export data for production use
